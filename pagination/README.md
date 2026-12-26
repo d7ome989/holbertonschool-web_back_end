@@ -21,6 +21,7 @@ deletion-resilient pagination.
 |------|-------------|
 | `0-simple_helper_function.py` | Returns the start and end indexes of a page |
 | `1-simple_pagination.py` | Returns a page of rows from the dataset |
+| `2-hypermedia_pagination.py` | Returns a page with navigation metadata |
 
 ## Author
 
