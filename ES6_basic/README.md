@@ -37,6 +37,7 @@ DISABLE_V8_COMPILE_CACHE=1 npx eslint 0-constants.js
 |------|-------------|
 | `0-constants.js` | Use `const` and `let` instead of `var` |
 | `1-block-scoped.js` | Block-scoped variables inside a condition |
+| `2-arrow.js` | Arrow function syntax |
 
 ## Author
 
